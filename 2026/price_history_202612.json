@@ -130,5 +130,17 @@
     "next_change_date": "2026-12-25",
     "predict_change_t": 0,
     "predict_change_l": 0
+  },
+  {
+    "prov": "山东",
+    "date": "2026-12-12",
+    "p0": 7.6,
+    "p92": 7.98,
+    "p95": 8.56,
+    "p98": 9.56,
+    "last_change_date": "2026-11-27",
+    "next_change_date": "2026-12-25",
+    "predict_change_t": -140,
+    "predict_change_l": -0.125
   }
 ]
